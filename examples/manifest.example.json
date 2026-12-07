@@ -1,0 +1,8 @@
+{
+  "title": "交互式文献导航功能测试（非真实学术文献）",
+  "papers": [
+    {"id":"C01","title":"测试论文一：人工智能与制造企业成本优势","authors":"模拟作者","journal":"模拟期刊（仅测试）","year":"2026","language":"zh","priority":"core","status":"fulltext","evidence":"fulltext","pdf_path":"papers/C01.pdf","source_url":"https://example.org/","reading_focus":"验证目录、原文跳转和返回目录。","research_use":"仅用于软件功能测试，不得引用。","verification_note":"模拟数据，未检索学术来源。"},
+    {"id":"E01","title":"Sample article: AI and product differentiation in manufacturing","authors":"Demo Author","journal":"Demo Journal (not real)","year":"2026","language":"en","priority":"reference","status":"fulltext","evidence":"fulltext","pdf_path":"papers/E01.pdf","source_url":"https://example.org/","reading_focus":"测试英文题名、合并及书签。","research_use":"仅用于软件功能测试，不得引用。"},
+    {"id":"E02","title":"Sample record without a local PDF","authors":"Demo Author","journal":"Demo Journal (not real)","year":"2026","language":"en","priority":"supplement","status":"online","evidence":"metadata","source_url":"https://example.org/","reading_focus":"验证缺失全文时只提供在线入口。","research_use":"仅用于软件功能测试，不得引用。"}
+  ]
+}
